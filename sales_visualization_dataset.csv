@@ -1,0 +1,241 @@
+Date,Region,Category,Customer_Segment,Sales_Amount,Units_Sold,Profit
+2025-01-01,North,Electronics,Retail,187776.53,245,40519.42
+2025-01-01,North,Apparel,Online,127573.11,266,16494.36
+2025-01-01,North,Home & Kitchen,Online,127861.78,311,35185.72
+2025-01-01,North,Groceries,Retail,98582.35,194,14697.84
+2025-01-01,South,Electronics,Wholesale,237790.5,386,39615.1
+2025-01-01,South,Apparel,Retail,141120.97,300,23530.95
+2025-01-01,South,Home & Kitchen,Wholesale,163822.65,327,33137.64
+2025-01-01,South,Groceries,Retail,117803.09,278,25587.68
+2025-01-01,East,Electronics,Retail,139686.6,188,26599.74
+2025-01-01,East,Apparel,Online,102366.65,158,12847.24
+2025-01-01,East,Home & Kitchen,Wholesale,98304.39,176,19976.52
+2025-01-01,East,Groceries,Online,68094.52,138,18735.09
+2025-01-01,West,Electronics,Retail,282919.27,636,42821.88
+2025-01-01,West,Apparel,Retail,193428.44,343,35240.41
+2025-01-01,West,Home & Kitchen,Retail,161727.15,299,33450.25
+2025-01-01,West,Groceries,Online,149003.62,185,19657.76
+2025-01-01,Central,Electronics,Online,106762.39,265,26741.19
+2025-01-01,Central,Apparel,Retail,84570.31,110,20584.69
+2025-01-01,Central,Home & Kitchen,Retail,66186.6,79,14543.03
+2025-01-01,Central,Groceries,Retail,56614.02,131,9610.64
+2025-02-01,North,Electronics,Retail,202162.78,239,39533.82
+2025-02-01,North,Apparel,Wholesale,150299.7,198,36331.29
+2025-02-01,North,Home & Kitchen,Retail,118975.87,179,22415.83
+2025-02-01,North,Groceries,Wholesale,109843.39,241,13733.57
+2025-02-01,South,Electronics,Retail,246989.03,289,39490.27
+2025-02-01,South,Apparel,Retail,147287.65,189,23066.38
+2025-02-01,South,Home & Kitchen,Wholesale,144150.55,166,35936.63
+2025-02-01,South,Groceries,Retail,121035.65,144,30087.95
+2025-02-01,East,Electronics,Retail,155429.67,193,40936.23
+2025-02-01,East,Apparel,Retail,118702.53,260,18573.34
+2025-02-01,East,Home & Kitchen,Retail,99242.36,245,20019.13
+2025-02-01,East,Groceries,Retail,80975.78,158,11270.08
+2025-02-01,West,Electronics,Retail,277158.22,420,64434.58
+2025-02-01,West,Apparel,Retail,207040.77,233,56727.43
+2025-02-01,West,Home & Kitchen,Wholesale,149399.31,275,18809.66
+2025-02-01,West,Groceries,Retail,144095.42,221,18478.31
+2025-02-01,Central,Electronics,Online,116814.17,247,23165.7
+2025-02-01,Central,Apparel,Online,86787.1,166,19747.68
+2025-02-01,Central,Home & Kitchen,Wholesale,79292.86,135,17537.12
+2025-02-01,Central,Groceries,Online,56575.92,84,7606.43
+2025-03-01,North,Electronics,Wholesale,177890.27,423,38165.09
+2025-03-01,North,Apparel,Retail,131748.07,322,26604.53
+2025-03-01,North,Home & Kitchen,Online,111119.51,149,20210.16
+2025-03-01,North,Groceries,Retail,103124.49,219,18002.51
+2025-03-01,South,Electronics,Wholesale,265791.06,328,55505.71
+2025-03-01,South,Apparel,Online,160697.87,308,21677.57
+2025-03-01,South,Home & Kitchen,Online,160121.22,281,28161.08
+2025-03-01,South,Groceries,Online,136367.13,160,35719.16
+2025-03-01,East,Electronics,Wholesale,148435.25,308,39152.57
+2025-03-01,East,Apparel,Wholesale,114208.32,282,15559.22
+2025-03-01,East,Home & Kitchen,Online,113397.68,156,17676.78
+2025-03-01,East,Groceries,Online,83790.2,161,14417.27
+2025-03-01,West,Electronics,Retail,307799.71,422,64924.0
+2025-03-01,West,Apparel,Retail,210865.71,361,34251.42
+2025-03-01,West,Home & Kitchen,Online,178522.02,211,39450.18
+2025-03-01,West,Groceries,Retail,150981.13,231,32053.99
+2025-03-01,Central,Electronics,Wholesale,126793.95,234,15708.57
+2025-03-01,Central,Apparel,Online,80335.61,164,21728.64
+2025-03-01,Central,Home & Kitchen,Retail,74543.13,182,20017.14
+2025-03-01,Central,Groceries,Online,65647.15,74,17999.08
+2025-04-01,North,Electronics,Retail,176964.51,214,30209.17
+2025-04-01,North,Apparel,Wholesale,119156.79,175,32146.69
+2025-04-01,North,Home & Kitchen,Retail,110881.05,156,30870.24
+2025-04-01,North,Groceries,Online,98824.27,149,25731.83
+2025-04-01,South,Electronics,Online,266433.32,459,44487.62
+2025-04-01,South,Apparel,Online,189899.71,235,49133.05
+2025-04-01,South,Home & Kitchen,Online,160469.17,200,35944.17
+2025-04-01,South,Groceries,Retail,164962.78,206,43286.37
+2025-04-01,East,Electronics,Retail,144696.33,209,18195.67
+2025-04-01,East,Apparel,Wholesale,108078.48,160,17924.45
+2025-04-01,East,Home & Kitchen,Online,93285.6,201,18989.12
+2025-04-01,East,Groceries,Retail,86229.23,169,18941.33
+2025-04-01,West,Electronics,Online,281804.75,420,62557.49
+2025-04-01,West,Apparel,Retail,190103.24,214,38516.45
+2025-04-01,West,Home & Kitchen,Retail,167147.03,269,22155.84
+2025-04-01,West,Groceries,Wholesale,154249.13,175,39141.77
+2025-04-01,Central,Electronics,Wholesale,107247.66,224,17163.79
+2025-04-01,Central,Apparel,Retail,82475.06,108,18608.98
+2025-04-01,Central,Home & Kitchen,Retail,87234.21,143,13925.8
+2025-04-01,Central,Groceries,Retail,66054.46,84,8078.66
+2025-05-01,North,Electronics,Retail,187012.3,293,25368.87
+2025-05-01,North,Apparel,Retail,136994.22,215,20235.73
+2025-05-01,North,Home & Kitchen,Retail,128344.91,178,16331.72
+2025-05-01,North,Groceries,Online,82253.48,115,16491.97
+2025-05-01,South,Electronics,Retail,214958.09,493,47889.89
+2025-05-01,South,Apparel,Wholesale,172784.84,249,46727.39
+2025-05-01,South,Home & Kitchen,Online,165234.61,262,34252.92
+2025-05-01,South,Groceries,Online,108089.94,182,29594.0
+2025-05-01,East,Electronics,Online,150036.06,344,25661.58
+2025-05-01,East,Apparel,Retail,99591.16,241,24929.16
+2025-05-01,East,Home & Kitchen,Online,94869.35,132,24703.55
+2025-05-01,East,Groceries,Retail,71281.77,88,11770.44
+2025-05-01,West,Electronics,Retail,283107.91,316,52663.4
+2025-05-01,West,Apparel,Online,200129.8,253,34928.37
+2025-05-01,West,Home & Kitchen,Retail,164990.84,212,39717.73
+2025-05-01,West,Groceries,Online,149461.44,175,30017.89
+2025-05-01,Central,Electronics,Online,119033.04,200,14490.37
+2025-05-01,Central,Apparel,Online,78623.78,176,13451.76
+2025-05-01,Central,Home & Kitchen,Retail,71500.55,99,13710.32
+2025-05-01,Central,Groceries,Online,60813.91,107,13841.43
+2025-06-01,North,Electronics,Retail,176388.17,395,35120.16
+2025-06-01,North,Apparel,Online,126032.12,186,24027.38
+2025-06-01,North,Home & Kitchen,Wholesale,98626.2,209,23851.93
+2025-06-01,North,Groceries,Online,84178.58,186,11234.23
+2025-06-01,South,Electronics,Retail,208822.78,472,58023.98
+2025-06-01,South,Apparel,Online,157877.42,269,39476.92
+2025-06-01,South,Home & Kitchen,Retail,128560.34,163,26913.42
+2025-06-01,South,Groceries,Retail,109694.34,128,15114.96
+2025-06-01,East,Electronics,Retail,136297.84,318,18946.88
+2025-06-01,East,Apparel,Wholesale,95248.46,131,22799.36
+2025-06-01,East,Home & Kitchen,Retail,85053.47,156,22026.8
+2025-06-01,East,Groceries,Online,72456.01,82,8835.63
+2025-06-01,West,Electronics,Online,252954.96,578,52770.63
+2025-06-01,West,Apparel,Wholesale,177678.81,268,39214.39
+2025-06-01,West,Home & Kitchen,Retail,183106.17,264,48373.95
+2025-06-01,West,Groceries,Online,119954.64,221,32635.56
+2025-06-01,Central,Electronics,Retail,123394.34,229,18521.42
+2025-06-01,Central,Apparel,Retail,70150.21,121,14969.0
+2025-06-01,Central,Home & Kitchen,Wholesale,67804.47,122,16965.17
+2025-06-01,Central,Groceries,Online,62105.06,129,16504.32
+2025-07-01,North,Electronics,Retail,138986.86,160,35937.86
+2025-07-01,North,Apparel,Online,127263.35,308,22937.2
+2025-07-01,North,Home & Kitchen,Online,84292.88,95,21472.69
+2025-07-01,North,Groceries,Retail,88576.12,139,16508.03
+2025-07-01,South,Electronics,Online,200809.2,255,54451.93
+2025-07-01,South,Apparel,Retail,143913.87,274,27643.99
+2025-07-01,South,Home & Kitchen,Wholesale,127384.22,247,28976.36
+2025-07-01,South,Groceries,Wholesale,107478.44,185,14850.21
+2025-07-01,East,Electronics,Wholesale,141930.69,215,36383.8
+2025-07-01,East,Apparel,Retail,91022.09,133,23689.83
+2025-07-01,East,Home & Kitchen,Retail,83462.62,110,12859.44
+2025-07-01,East,Groceries,Wholesale,72044.77,176,12686.65
+2025-07-01,West,Electronics,Wholesale,208103.56,244,36568.14
+2025-07-01,West,Apparel,Wholesale,137402.19,173,25206.0
+2025-07-01,West,Home & Kitchen,Retail,124795.94,198,34544.17
+2025-07-01,West,Groceries,Retail,117689.67,208,26049.92
+2025-07-01,Central,Electronics,Online,99973.47,203,17526.03
+2025-07-01,Central,Apparel,Retail,64158.67,100,14551.78
+2025-07-01,Central,Home & Kitchen,Retail,58460.22,119,7844.92
+2025-07-01,Central,Groceries,Retail,46781.68,74,7158.22
+2025-08-01,North,Electronics,Wholesale,169151.84,403,41933.7
+2025-08-01,North,Apparel,Online,104706.1,237,27199.77
+2025-08-01,North,Home & Kitchen,Retail,91056.48,113,21828.2
+2025-08-01,North,Groceries,Retail,73847.38,146,13239.03
+2025-08-01,South,Electronics,Retail,165924.11,262,39754.65
+2025-08-01,South,Apparel,Online,149612.38,284,35029.63
+2025-08-01,South,Home & Kitchen,Wholesale,147913.52,326,28338.16
+2025-08-01,South,Groceries,Retail,105799.84,202,17253.72
+2025-08-01,East,Electronics,Wholesale,112624.75,244,29562.24
+2025-08-01,East,Apparel,Retail,77494.18,104,19084.29
+2025-08-01,East,Home & Kitchen,Retail,75116.32,108,17973.11
+2025-08-01,East,Groceries,Retail,56872.12,122,9406.88
+2025-08-01,West,Electronics,Wholesale,232239.47,401,64525.98
+2025-08-01,West,Apparel,Retail,178033.61,343,24263.35
+2025-08-01,West,Home & Kitchen,Retail,128834.77,261,21337.0
+2025-08-01,West,Groceries,Wholesale,106864.89,125,14195.65
+2025-08-01,Central,Electronics,Online,93336.82,204,17141.95
+2025-08-01,Central,Apparel,Retail,64994.94,78,16296.28
+2025-08-01,Central,Home & Kitchen,Wholesale,59727.62,69,12487.97
+2025-08-01,Central,Groceries,Retail,43310.74,80,10529.66
+2025-09-01,North,Electronics,Retail,134080.53,205,21290.05
+2025-09-01,North,Apparel,Wholesale,87272.16,123,14502.97
+2025-09-01,North,Home & Kitchen,Retail,89285.49,134,11454.59
+2025-09-01,North,Groceries,Online,66325.04,141,8631.54
+2025-09-01,South,Electronics,Online,199298.86,377,45647.5
+2025-09-01,South,Apparel,Retail,125669.56,180,24562.39
+2025-09-01,South,Home & Kitchen,Retail,121292.46,148,33283.17
+2025-09-01,South,Groceries,Retail,93319.13,121,25208.71
+2025-09-01,East,Electronics,Retail,116828.73,169,29755.41
+2025-09-01,East,Apparel,Retail,81842.86,102,12461.42
+2025-09-01,East,Home & Kitchen,Retail,75231.39,102,15323.92
+2025-09-01,East,Groceries,Online,57660.39,68,10539.81
+2025-09-01,West,Electronics,Online,176784.77,280,29738.82
+2025-09-01,West,Apparel,Online,138707.4,212,21798.43
+2025-09-01,West,Home & Kitchen,Retail,141579.61,165,31130.25
+2025-09-01,West,Groceries,Retail,89414.35,102,19709.9
+2025-09-01,Central,Electronics,Online,91666.86,129,18824.14
+2025-09-01,Central,Apparel,Retail,61632.03,77,8891.53
+2025-09-01,Central,Home & Kitchen,Online,59826.55,143,12634.31
+2025-09-01,Central,Groceries,Online,42756.46,50,7470.97
+2025-10-01,North,Electronics,Retail,200550.73,251,28876.65
+2025-10-01,North,Apparel,Wholesale,134947.36,177,31740.41
+2025-10-01,North,Home & Kitchen,Retail,133103.59,253,23334.57
+2025-10-01,North,Groceries,Retail,121243.9,141,25866.5
+2025-10-01,South,Electronics,Wholesale,278620.91,584,59568.25
+2025-10-01,South,Apparel,Online,188273.96,266,23138.42
+2025-10-01,South,Home & Kitchen,Online,167877.57,224,44924.02
+2025-10-01,South,Groceries,Wholesale,144068.52,302,30572.23
+2025-10-01,East,Electronics,Retail,187769.87,216,50339.41
+2025-10-01,East,Apparel,Online,114094.27,249,31669.67
+2025-10-01,East,Home & Kitchen,Retail,105150.93,151,19330.99
+2025-10-01,East,Groceries,Retail,93148.22,164,23143.29
+2025-10-01,West,Electronics,Retail,278644.79,416,74447.45
+2025-10-01,West,Apparel,Retail,187896.08,327,44719.3
+2025-10-01,West,Home & Kitchen,Retail,186621.21,396,27661.35
+2025-10-01,West,Groceries,Retail,137177.69,225,36540.75
+2025-10-01,Central,Electronics,Retail,147059.7,361,33259.9
+2025-10-01,Central,Apparel,Retail,99754.32,113,14343.28
+2025-10-01,Central,Home & Kitchen,Retail,97104.21,223,23304.4
+2025-10-01,Central,Groceries,Retail,66197.32,77,10116.43
+2025-11-01,North,Electronics,Online,213638.74,313,27882.71
+2025-11-01,North,Apparel,Retail,146348.48,233,29840.81
+2025-11-01,North,Home & Kitchen,Online,148061.83,309,22077.28
+2025-11-01,North,Groceries,Retail,91887.63,105,16514.92
+2025-11-01,South,Electronics,Online,252093.51,610,36549.63
+2025-11-01,South,Apparel,Retail,225328.4,308,28016.29
+2025-11-01,South,Home & Kitchen,Online,183950.48,448,25138.19
+2025-11-01,South,Groceries,Retail,129437.78,264,29050.93
+2025-11-01,East,Electronics,Online,170691.45,224,43852.59
+2025-11-01,East,Apparel,Retail,120584.91,201,27359.95
+2025-11-01,East,Home & Kitchen,Retail,114585.58,281,15317.96
+2025-11-01,East,Groceries,Wholesale,87288.52,211,13008.58
+2025-11-01,West,Electronics,Retail,340258.81,420,59440.08
+2025-11-01,West,Apparel,Retail,222964.85,378,47814.19
+2025-11-01,West,Home & Kitchen,Retail,178754.69,264,33924.11
+2025-11-01,West,Groceries,Retail,185819.8,212,45001.27
+2025-11-01,Central,Electronics,Retail,133471.93,157,33097.95
+2025-11-01,Central,Apparel,Wholesale,104065.26,253,16961.43
+2025-11-01,Central,Home & Kitchen,Online,75074.02,159,19037.93
+2025-11-01,Central,Groceries,Retail,72943.9,110,10756.94
+2025-12-01,North,Electronics,Wholesale,170632.16,317,35605.55
+2025-12-01,North,Apparel,Retail,110607.62,135,16926.0
+2025-12-01,North,Home & Kitchen,Retail,107762.94,153,24398.16
+2025-12-01,North,Groceries,Retail,93192.36,108,17427.28
+2025-12-01,South,Electronics,Retail,206153.15,426,49082.05
+2025-12-01,South,Apparel,Retail,155323.53,221,24736.18
+2025-12-01,South,Home & Kitchen,Wholesale,126325.68,166,21164.54
+2025-12-01,South,Groceries,Online,99532.16,156,22512.92
+2025-12-01,East,Electronics,Wholesale,127126.73,305,20589.73
+2025-12-01,East,Apparel,Wholesale,102962.42,241,20532.62
+2025-12-01,East,Home & Kitchen,Online,93688.61,206,12368.96
+2025-12-01,East,Groceries,Retail,66250.96,102,15247.29
+2025-12-01,West,Electronics,Retail,262570.11,328,60693.46
+2025-12-01,West,Apparel,Retail,169512.97,243,30131.92
+2025-12-01,West,Home & Kitchen,Online,155269.88,315,32094.93
+2025-12-01,West,Groceries,Wholesale,134145.75,175,33408.97
+2025-12-01,Central,Electronics,Retail,112004.95,213,22211.48
+2025-12-01,Central,Apparel,Retail,77755.08,86,21075.48
+2025-12-01,Central,Home & Kitchen,Online,68268.38,139,14395.84
+2025-12-01,Central,Groceries,Retail,54897.21,131,12713.49
